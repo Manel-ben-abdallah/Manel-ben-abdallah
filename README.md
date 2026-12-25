@@ -1,0 +1,30 @@
+# Hi, I'm Manel BEN ABDALLAH 👋
+
+**Embedded, test & validation and AI engineer** · 🇫🇷 Ingénieure systèmes embarqués, test & validation et IA
+
+Engineer graduated in 2026 from ENISo (industrial electronics, embedded systems track, ranked 10/68). Two internships at Ampere Software Technology (Renault Group) on Android Automotive OS — test automation, then an AI tool for software quality — and today Product Owner & software QA on AI projects. I like building things that are measured, tested and reliable: from STM32 firmware to NLP pipelines.
+
+🌐 Portfolio: https://manel-ben-abdallah.github.io · 💼 [LinkedIn](https://www.linkedin.com/in/manel-ben-abdallah) · ✉️ manelbenabdallah.pro@gmail.com
+
+## Projects
+
+| Project | Domain | Content |
+|---|---|---|
+| [DupDetect AI — duplicate Jira bug detection](https://github.com/Manel-ben-abdallah/dupdetect-ai) | AI / NLP | case study |
+| [AI Translation — real-time conference translation](https://github.com/Manel-ben-abdallah/realtime-conference-translation) | AI / NLP | case study |
+| [CATBox — Android Automotive OS test automation](https://github.com/Manel-ben-abdallah/catbox-aaos-test-automation) | Test & validation | case study |
+| [Scientific conference management platform (Product Owner)](https://github.com/Manel-ben-abdallah/conference-platform-product) | Product | case study |
+| [E-learning platform (Product Owner)](https://github.com/Manel-ben-abdallah/elearning-platform-product) | Product | case study |
+| [UDS diagnostics for an EV battery management system](https://github.com/Manel-ben-abdallah/uds-bms-diagnostics-canoe) | Embedded | case study |
+| [Distributed embedded system — battery monitoring & motor control](https://github.com/Manel-ben-abdallah/stm32-battery-motor-control) | Embedded | code |
+| [Industrial monitoring system on two STM32](https://github.com/Manel-ben-abdallah/stm32-industrial-monitoring) | Embedded | code |
+| [FreeRTOS on STM32 — labs](https://github.com/Manel-ben-abdallah/stm32-freertos-labs) | Embedded | code |
+| [Student management app (Flutter + Firebase)](https://github.com/Manel-ben-abdallah/flutter-student-management) | Apps & signal | code |
+| [Audio signal denoising (MATLAB)](https://github.com/Manel-ben-abdallah/matlab-audio-denoising) | Apps & signal | code |
+
+## Toolbox
+
+- **Embedded**: Embedded C, STM32 (HAL, CubeIDE), FreeRTOS, I2C / UART / PWM, CAN, UDS (CANoe, CAPL), AUTOSAR (coursework)
+- **Test & validation**: Test strategy, Test automation (Python, Shell), Android Automotive OS, ADB, Jira, traceability, ISTQB Foundation syllabus (coursework)
+- **AI / NLP**: Python, PyTorch, Sentence-Transformers, FAISS, Whisper, ASR, OCR (EasyOCR, OpenCV), Flask, SQLite
+- **Product**: Scrum, backlog, User stories, BPMN, UML, Client demos
