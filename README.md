@@ -14,8 +14,8 @@ Engineer graduated in 2026 from ENISo (industrial electronics, embedded systems 
 | [AI Translation — real-time conference translation](https://github.com/Manel-ben-abdallah/realtime-conference-translation) | AI / NLP | case study |
 | [CATBox — Android Automotive OS test automation](https://github.com/Manel-ben-abdallah/catbox-aaos-test-automation) | Test & validation | case study |
 | [Scientific conference management platform (Product Owner)](https://github.com/Manel-ben-abdallah/conference-platform-product) | Product | case study |
-| [E-learning platform (Product Owner)](https://github.com/Manel-ben-abdallah/elearning-platform-product) | Product | case study |
-| [UDS diagnostics for an EV battery management system](https://github.com/Manel-ben-abdallah/uds-bms-diagnostics-canoe) | Embedded | case study |
+| [Online education platform (Product Owner)](https://github.com/Manel-ben-abdallah/online-education-platform-product) | Product | case study |
+| [UDS diagnostics for an EV battery management system](https://github.com/Manel-ben-abdallah/uds-bms-diagnostics-canoe) | Test & validation | case study |
 | [Distributed embedded system — battery monitoring & motor control](https://github.com/Manel-ben-abdallah/stm32-battery-motor-control) | Embedded | code |
 | [Industrial monitoring system on two STM32](https://github.com/Manel-ben-abdallah/stm32-industrial-monitoring) | Embedded | code |
 | [FreeRTOS on STM32 — labs](https://github.com/Manel-ben-abdallah/stm32-freertos-labs) | Embedded | code |
