@@ -2,7 +2,7 @@
 
 **Embedded, test & validation and AI engineer** · 🇫🇷 Ingénieure systèmes embarqués, test & validation et IA
 
-Engineer graduated in 2026 from ENISo (industrial electronics, embedded systems track, ranked 10/68). Two internships at Ampere Software Technology (Renault Group) on Android Automotive OS — test automation, then an AI tool for software quality — and today Product Owner & software QA on AI projects. I like building things that are measured, tested and reliable: from STM32 firmware to NLP pipelines.
+Embedded systems engineer (ENISo, 2026), I design, test and make reliable systems — from STM32 firmware to AI pipelines. At Ampere Software Technology (Renault Group), I automated Android Automotive OS testing, then developed an AI tool that detects duplicate Jira tickets. Today Product Owner and QA / AI engineer, I lead products from scope to delivery, design test cases traceable to requirements and validate and improve a real-time conference translation platform: sentence segmentation, linguistic verification, model benchmarking and end-to-end testing.
 
 🌐 Portfolio: https://manel-ben-abdallah.github.io · 💼 [LinkedIn](https://www.linkedin.com/in/manel-ben-abdallah) · ✉️ manelbenabdallah.pro@gmail.com
 
@@ -24,7 +24,7 @@ Engineer graduated in 2026 from ENISo (industrial electronics, embedded systems 
 
 ## Toolbox
 
-- **Embedded**: Embedded C, STM32 (HAL, CubeIDE), FreeRTOS, I2C / UART / PWM, CAN, UDS (CANoe, CAPL), AUTOSAR (coursework)
+- **Embedded**: Embedded C, STM32 (HAL, CubeIDE), FreeRTOS, I2C / UART / PWM, CAN, UDS (CANoe, CAPL)
 - **Test & validation**: Test strategy, Test automation (Python, Shell), Android Automotive OS, ADB, Jira, traceability, ISTQB Foundation syllabus (coursework)
 - **AI / NLP**: Python, PyTorch, Sentence-Transformers, FAISS, Whisper, ASR, OCR (EasyOCR, OpenCV), Flask, SQLite
 - **Product**: Scrum, backlog, User stories, BPMN, UML, Client demos
